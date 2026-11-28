@@ -1,4 +1,3 @@
-print('请输入您的餐费（$xx）与小费比例（xx%）：')
 cost = input()
 rate =input()
 c = float(cost.strip().lstrip("$"))
@@ -11,5 +10,6 @@ def convert(c,r):
 
 def main():
     tip=convert(c,r)
-    print(f'Leave${tip:.2f}')
+    print(f'Leave ${tip:.2f}')
+
 main()

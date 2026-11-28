@@ -1,15 +1,13 @@
-cost = input()
-rate =input()
-c = float(cost.strip().lstrip("$"))
-r = float(rate.strip().rstrip("%")) / 100
-def convert(c,r):
-    float_cost = float(c)
-    float_rate = float(r)
-    tip = float_cost * float_rate
-    return tip
+def convert(cost: str, rate: str) -> float:
+    c = float(cost.strip().lstrip("$"))
+    r = float(rate.strip().rstrip("%")) / 100
+    return c * r
+
 
 def main():
-    tip=convert(c,r)
-    print(f'Leave ${tip:.2f}')
+    cost = input("How much was the meal? ")
+    rate = input("What percentage would you like to tip? ")
+    print(f"Leave ${convert(cost, rate):.2f}")
+
 
 main()

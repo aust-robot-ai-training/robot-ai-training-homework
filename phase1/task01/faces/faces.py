@@ -1,4 +1,4 @@
-text = input('请输入文本：')
+text = input('')
 def convert(text: str):
     return text.replace(':)', '🙂').replace(':(','☹️')
 

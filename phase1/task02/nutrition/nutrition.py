@@ -25,7 +25,7 @@ def main():
     userl=user.lower()
     if userl in fruits:
         put=fruits[userl]
-        print(f"Calories{put}")
+        print(f"Calories:{put}")
     else:
         0
 main()        

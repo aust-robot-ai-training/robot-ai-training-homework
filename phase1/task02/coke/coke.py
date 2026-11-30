@@ -9,5 +9,5 @@ def main():
             a=a+c
           
             x=a-b
-            print("change:%d"%x)
+            print("Change Owed:%d"%x)
 main()

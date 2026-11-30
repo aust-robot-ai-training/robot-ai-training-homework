@@ -18,7 +18,7 @@ def lenth(s):
             return False
     return True
 def main():
-    r=input()
+    r=input("Plate: ")
     if lenth(r):
         print("Valid")
     else:

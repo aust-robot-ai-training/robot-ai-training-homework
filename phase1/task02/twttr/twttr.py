@@ -1,5 +1,5 @@
 def main():
-    text=input("Input")
+    text=input("Input: ")
     for a in "aeiouAEIOU":
         text=text.replace(a,"")
     print(f"{text}")

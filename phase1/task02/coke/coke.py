@@ -7,5 +7,5 @@ def main():
             a-=c
     if a<=0:
         change=abs(a)
-        print("Change Owed:%d"%change)
+        print("Change Owed: %d"%change)
 main()

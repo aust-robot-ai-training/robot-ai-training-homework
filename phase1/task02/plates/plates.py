@@ -11,9 +11,11 @@ def lenth(s):
                     return False
                 else:
                     num=True
-        else:
+        elif char.isalphan():
             if num==True:
                return False
+        else:
+            return False
     return True
 def main():
     r=input()

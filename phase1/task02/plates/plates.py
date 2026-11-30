@@ -11,7 +11,7 @@ def lenth(s):
                     return False
                 else:
                     num=True
-        elif char.isalphan():
+        elif char.isalpha():
             if num==True:
                return False
         else:

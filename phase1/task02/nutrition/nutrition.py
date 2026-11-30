@@ -21,7 +21,7 @@ def main():
         "tangerine": 50,
         "watermelon": 80
     }
-    user=input()
+    user=input("Item: ")
     userl=user.lower()
     if userl in fruits:
         put=fruits[userl]

@@ -1,13 +1,11 @@
 def main():
-    a=0
-    b=50
-    while a<b:
-        d=b-a
-        print(f"Amount Due:{d}")
-        c=int(input("Inser Coin"))
+    a=50
+    while a>0:
+        print(f"Amount Due: {a}")
+        c=int(input("Insert Coin"))
         if c in (25,10,5):
-            a=a+c
-          
-            x=a-b
-            print("Change Owed:%d"%x)
+            a-=c
+    if a<=0:
+        change=abs(a)
+        print("Change Owed:%d"%change)
 main()

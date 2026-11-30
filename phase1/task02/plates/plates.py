@@ -1,10 +1,10 @@
-def lenth(str):
-    if not (2<=len(str)<=6):
+def lenth(s):
+    if not (2<=len(s)<=6):
         return False
-    if not (str[0].isalpha() and str[1].isalpha()):
+    if not (s[0].isalpha() and s[1].isalpha()):
         return False
     num=False
-    for char in str:
+    for char in s:
         if char.isdigit():
             if num==False:
                 if char=='0':
@@ -13,7 +13,7 @@ def lenth(str):
                     num=True
         else:
             if num==True:
-                return False
+               return False
     return True
 def main():
     r=input()

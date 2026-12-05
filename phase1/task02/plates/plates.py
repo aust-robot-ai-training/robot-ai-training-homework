@@ -16,7 +16,7 @@ def is_valid(s:str):
     return True
 
 def main():
-    plate = input('Plate:')
+    plate = input('Plate: ')
     if is_valid(plate):
         print("Valid")
     else:

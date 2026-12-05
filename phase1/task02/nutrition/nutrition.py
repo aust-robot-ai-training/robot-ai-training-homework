@@ -23,7 +23,7 @@ FRUITS = {
 
 
 def main():
-    fruit = input().lower()
+    fruit = input("Item: ").strip().lower()
     if fruit in FRUITS:
         print(f"Calories: {FRUITS[fruit]}")
     

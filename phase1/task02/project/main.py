@@ -101,21 +101,21 @@ def main():
         print("5. 按总分降序查看")
         print("6. 统计")
         print("7. 退出")
-        choice = int(input("请选择功能（1-7）："))
+        choice = input("请选择功能（1-7）：")
 
-        if choice == 1:
+        if choice == "1":
             add_student(students)
-        elif choice == 2:
+        elif choice == "2":
             view_all(students)
-        elif choice == 3:
+        elif choice == "3":
             search_student(students)
-        elif choice == 4:
+        elif choice == "4":
             modify_or_delete(students)
-        elif choice == 5:
+        elif choice == "5":
             view_sorted(students)
-        elif choice == 6:
+        elif choice == "6":
             statistics(students)
-        elif choice == 7:
+        elif choice == "7":
             break
         else:
             print("无效的选择，请重新输入。")

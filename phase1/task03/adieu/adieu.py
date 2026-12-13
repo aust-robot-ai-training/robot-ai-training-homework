@@ -13,8 +13,9 @@ def main() -> None:
     names: list[str] = []
     while True:
         try:
-            name = input().strip()
+            name = input("Name: ").strip()
         except EOFError:
+            print()
             break
 
         if name:

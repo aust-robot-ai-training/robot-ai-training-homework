@@ -23,7 +23,7 @@ def main() -> None:
         sys.exit("Invalid usage")
 
     figlet.setFont(font=font)
-    text = input()
+    text = input("Text: ")
     print(figlet.renderText(text), end="")
 
 

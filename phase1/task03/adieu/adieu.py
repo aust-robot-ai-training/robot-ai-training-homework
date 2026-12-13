@@ -9,8 +9,9 @@ def main() -> None:
     names: list[str] = []
     while True:
         try:
-            name = input()
+            name = input("Name: ")
         except EOFError:
+            print()
             break
         name = name.strip()
         if name:

@@ -3,14 +3,12 @@ def main():
     while True:
         try:
             item=input().strip()
-            key=item.lower()
-            if key in count_dict:
-                count_dict[key]+=1
-            else:
-                count_dict[key]=1
+            if item=="":
+                continue
+            count_dict[item]=count_dict.get(item,0)+1
         except EOFError:
             break
     for k in sorted(count_dict.keys()):
-        print(f"{count_dict[k]}{k.upper()}")
+        print(f"{count_dict[k]}{k}")
 if __name__=="__main__":
     main()

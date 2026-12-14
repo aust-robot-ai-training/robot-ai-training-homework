@@ -1,4 +1,4 @@
-import inflect
+
 def main():
     names=[]
     while True:
@@ -7,8 +7,12 @@ def main():
             names.append(name)
         except EOFError:
             break
-    p=inflect.engine()
-    joined=p.join(names)
+    if len(names)==1:
+        joined=names[0]
+    elif len(names)==2:
+        joined=" and ".join(names)
+    else:
+        joined=", ".join(names[:-1])+", and"+names[-1]
     print(f"Adieu,adieu,to{joined}")
 if __name__=="__main__":
     main()

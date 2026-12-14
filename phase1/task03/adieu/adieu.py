@@ -8,11 +8,11 @@ def main():
         except EOFError:
             break
     if len(names)==1:
-        joined=names[0]
+        out=names[0]
     elif len(names)==2:
-        joined=" and ".join(names)
+        out=" and ".join(names)
     else:
-        joined=", ".join(names[:-1])+", and"+names[-1]
-    print(f"Adieu,adieu,to{joined}")
+        out=", ".join(names[:-1])+", and"+names[-1]
+    print(f"Adieu,adieu,to{out}")
 if __name__=="__main__":
     main()

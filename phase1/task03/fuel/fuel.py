@@ -6,9 +6,9 @@ def main():
             x_str,y_str=s.split("/")
             x=int(x_str)
             y=int(y_str)
-            if x>y:
-                continue
             frac=Fraction(x,y)
+            if frac>1:
+                continue
             pct=round(float(frac)*100)
             if pct<=1:
                 print("E")

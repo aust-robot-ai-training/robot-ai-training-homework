@@ -1,0 +1,4 @@
+image_id,relative_path,group
+coffee01,photos/coffee.png,train
+cat01,photos/chelsea.png,val
+camera01,nested/灰度相机.PNG,test
